@@ -1,0 +1,21 @@
+name: dsan6600-final-project
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  # Data handling
+  - numpy
+  - pandas
+  - openpyxl
+  # Visualization
+  - matplotlib
+  - seaborn
+  # Modeling
+  - scikit-learn
+  # Notebooks
+  - jupyterlab
+  - ipykernel
+  - pip:
+      - torch
+      - transformers
