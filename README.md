@@ -29,6 +29,8 @@ This project looks to analyze textual data collected from the All India Council 
 │   ├── tfidf_logistic_regression.ipynb  # TF-IDF + Logistic Regression baseline
 │   ├── neural_baseline.ipynb            # PyTorch neural network baseline
 │   └── advanced_extension.ipynb         # Fine-tuned transformer model
+├── demo_artifact/
+│   └── artifact.pdf                   # Demo artifact
 └── docs/
     ├── check-in-1.md                  # Check-In 1 writeup
     ├── check-in-2.md                  # Check-In 2 writeup
@@ -52,7 +54,7 @@ This project uses a conda environment defined in `environment.yml`.
 
 1. Clone the repository and move into it:
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/mauramann/6600-final-project-group5
    cd 6600-final-project-group5
    ```
 2. Create the environment from the file:
