@@ -30,8 +30,22 @@ Due to the fact that there was an extreme class-imbalance, we focused on maximiz
 | Suggestion F1 | 0 | 0 | 0 |
 | Willing to Support F1 | 0 | 0 | 0 |
 
-## Comparisons
+The BERT Transformer model performed the best in terms of both macro-f1 and accuracy, although both are not too much higher than the TF-IDF model. The CNN neural baseline has the second highest macro-f1, but with that it sacrificed accuracy. The higher macro-f1 score indicates that the BERT Transformer model was better at predicting minority classes. This is also reinforced by the fact that the test accuracy was above the majority-class baseline of 0.6160. The BERT Transformer model is better at predicting the Enquiry class and the majority class, Grievance. The CNN is better at predicting the Required Support and the Complaint class. The TF-IDF model had the most success with the majority class, Grievance, as well. All models could not correctly predict Appreciation, Suggestion, or Willing to Support.
+
+## Comparison
+
+| Model | Test Macro-F1 | Test Accuracy |
+|-------|--------|--------------|
+| Majority-Class Baseline | 0.1089 | 0.6160 |
+| BERT from scratch | 0.1089 | 0.6160 |
+| BERT Transformer | 0.1918 | 0.6324 |
+
+To examine what could have contributed to the BERT Transformer performing better, a controlled comparison was done with a BERT model trained from scratch. This means the BERT Transformer had pre-trained weights whereas the BERT model from scratch was starting out with randomly initialized weights. The BERT from scratch model scored exactly the same as the majority-class baseline, indicating it guessed every observation as the majority class label. Since the BERT Transformer out-performed the BERT model from scratch even though everything else about the implementations were the same, this means the pre-trained weights contributed to the BERT Transformer's success. The pre-training meant the BERT Transformer model already understood word meanings and grammar. While the CNN model scored better than the BERT from scratch model in macro-F1, the BERT Tranformer beat it out, suggesting again that the improvement came from pre-training.
 
 ## Failure Analysis and Limitations
 
+The biggest failure was the lack of success with any of the models being able to predict the smaller minority classes. Additionally, in many instances, smaller classes were incorrectly predicted to be the majority class. While the BERT Transformer had some success with the smaller classes and was the best performing mode,l it's final macro-F1 score of 0.1918 is still relatively low. A reason for this could be the quality of the data. The largest class made up 61.6% of the data, which creates an extreme imbalance when the model needs to differentiate between 7 different classes. Many of the observations were also smaller text snippets, giving the models less context. As another limitation, the data originated from a narrow focus, technical institutions in India, limiting its generalizability.
+
 ## Future Work
+
+In the future, if this experiment were to be continued, we could source more observations for the minority classes to see if that leads to any model improvement. We didn't explore class weighting in this implementation, which could be a good technique for future work with the unbalanced classes. In general, it would also be good to source a different technical textual data set and compare its results to see if this data set just happened to be difficult for the models to learn.

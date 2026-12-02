@@ -28,7 +28,8 @@ This project looks to analyze textual data collected from the All India Council 
 ├── models/
 │   ├── tfidf_logistic_regression.ipynb  # TF-IDF + Logistic Regression baseline
 │   ├── neural_baseline.ipynb            # PyTorch neural network baseline
-│   └── advanced_extension.ipynb         # Fine-tuned transformer model
+│   ├── advanced_extension.ipynb         # Fine-tuned transformer model
+│   └── class_distribution.png           # Sentiment class distribution plot
 ├── demo_artifact/
 │   └── artifact.pdf                   # Demo artifact
 └── docs/
