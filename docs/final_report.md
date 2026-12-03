@@ -30,7 +30,7 @@ The dataset exhibited severe class imbalance, with Grievance accounting for appr
 
 ### Data Splitting
 
-For the TF-IDF Logistic Regression experiment, we used stratified sampling with a random seed of 42 to preserve class proportions and ensure reproducibility.
+We used stratified sampling with a random seed of 42 to preserve class proportions and ensure reproducibility.
 
 | Dataset Split | Observations |
 |---|---:|
